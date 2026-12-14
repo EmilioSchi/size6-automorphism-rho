@@ -1,0 +1,6 @@
+# Lake build artifacts and local research materials
+/.lake/
+/references/
+/*.pdf
+/*.txt
+.DS_Store

@@ -1,0 +1,7 @@
+name = "EqvProof"
+version = "0.1.0"
+defaultTargets = ["EqvProof"]
+
+[[lean_lib]]
+name = "EqvProof"
+roots = ["EqvProof"]
